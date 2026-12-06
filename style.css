@@ -3041,3 +3041,764 @@ words moving in background sentence
     }
 }
 
+/* ========================================
+   CIDH-BU MUSHROOM PILOT PHOTO GALLERY
+   ======================================== */
+
+.gallery-projects {
+    width: 100%;
+    margin: 55px auto 40px;
+}
+
+.gallery-project {
+    margin-bottom: 55px;
+    padding: 30px;
+    background: #f8faf7;
+    border-radius: 14px;
+    border: 1px solid #e5eee5;
+}
+
+.gallery-project h3 {
+    color: #236b3b;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.gallery-project p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    text-align: left;
+    max-width: 750px;
+}
+
+/* Photo grid */
+
+.project-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* Individual photo cards */
+
+.project-photo-grid figure {
+    margin: 0;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.09);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-photo-grid figure:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.13);
+}
+
+/* Photographs */
+
+.project-photo-grid img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Photo captions */
+
+.project-photo-grid figcaption {
+    padding: 15px;
+    color: #333333;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+/* Tablet screens */
+
+@media screen and (max-width: 900px) {
+    .project-photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-project {
+        padding: 22px;
+    }
+}
+
+/* Mobile phones */
+
+@media screen and (max-width: 600px) {
+    .gallery-projects {
+        margin-top: 35px;
+    }
+
+    .gallery-project {
+        padding: 15px;
+        margin-bottom: 35px;
+    }
+
+    .gallery-project h3 {
+        font-size: 20px;
+    }
+
+    .project-photo-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .project-photo-grid img {
+        height: 250px;
+    }
+
+    .project-photo-grid figcaption {
+        font-size: 14px;
+    }
+}
+/* Mushroom Production Section Link */
+#mushroom-production {
+    scroll-margin-top: 120px;
+}
+
+/* ========================================
+   CIDH-BU NEWS & EVENTS STYLING
+   ======================================== */
+
+.news-section {
+    padding: 80px 7%;
+    background: #f7faf7;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    margin-top: 45px;
+    align-items: stretch;
+}
+
+.news-card {
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #e5ebe5;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* News image area */
+
+.news-image {
+    height: 220px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* News category label */
+
+.news-category {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    background: #236b3b;
+    color: #ffffff;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* News content */
+
+.news-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.news-date {
+    color: #b58a35;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.news-content h3 {
+    color: #234f32;
+    font-size: 20px;
+    line-height: 1.45;
+    margin-bottom: 15px;
+}
+
+.news-content p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Read More links */
+
+.news-link {
+    display: inline-block;
+    margin-top: auto;
+    padding-top: 22px;
+    color: #236b3b;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.news-link:hover {
+    color: #c18b2d;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 900px) {
+    .news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 600px) {
+    .news-section {
+        padding: 55px 5%;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .news-image {
+        height: 230px;
+    }
+
+    .news-content {
+        padding: 22px;
+    }
+
+    .news-content h3 {
+        font-size: 19px;
+    }
+}
+
+/* ========================================
+   CIDH-BU PROGRAMS & SERVICES
+   COMPLETE SECTION STYLING
+   ======================================== */
+
+/* Main section */
+
+.programs-section {
+    padding: 85px 7%;
+    background: #f7faf7;
+    position: relative;
+}
+
+/* Section introduction */
+
+.programs-section .section-header {
+    max-width: 850px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.programs-section .section-tag {
+    color: #b58a35;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.programs-section .section-header h2 {
+    color: #1e5631;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.programs-section .section-intro {
+    color: #5b665e;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* Programme cards grid */
+
+.programs-section .programs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* Individual programme cards */
+
+.programs-section .program-card {
+    background: #ffffff;
+    padding: 32px 28px;
+    border-radius: 14px;
+    border: 1px solid #e4ebe4;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.programs-section .program-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.10);
+    border-color: #c6dccb;
+}
+
+/* Programme numbers */
+
+.programs-section .program-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    background: #e8f2e9;
+    color: #236b3b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+/* Programme headings */
+
+.programs-section .program-card h3 {
+    color: #234f32;
+    font-size: 20px;
+    line-height: 1.45;
+    margin-bottom: 15px;
+}
+
+/* Programme descriptions */
+
+.programs-section .program-card p {
+    color: #59615b;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+/* Programme links */
+
+.programs-section .program-card a {
+    display: inline-block;
+    margin-top: auto;
+    padding-top: 12px;
+    color: #236b3b;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.programs-section .program-card a:hover {
+    color: #c18b2d;
+}
+
+/* Primary programme button */
+
+.programs-section .program-card .btn-primary {
+    align-self: flex-start;
+    background: #236b3b;
+    color: #ffffff;
+    padding: 12px 22px;
+    border-radius: 6px;
+    margin-top: auto;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.programs-section .program-card .btn-primary:hover {
+    background: #174d2b;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   PROGRAMS CALL TO ACTION
+   ======================================== */
+
+.programs-section .programs-cta {
+    background: linear-gradient(135deg, #174d2b, #236b3b);
+    padding: 55px 35px;
+    margin: 60px auto 0;
+    max-width: 1100px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.programs-section .programs-cta h3 {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.programs-section .programs-cta p {
+    color: #e8f2e9;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+.programs-section .programs-cta .btn {
+    display: inline-block;
+    background: #d5a33b;
+    color: #173e25;
+    padding: 14px 30px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.programs-section .programs-cta .btn:hover {
+    background: #ffffff;
+    color: #236b3b;
+    transform: translateY(-3px);
+}
+
+/* ========================================
+   TABLET RESPONSIVENESS
+   ======================================== */
+
+@media screen and (max-width: 1000px) {
+    .programs-section .programs-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+   ======================================== */
+
+@media screen and (max-width: 600px) {
+
+    .programs-section {
+        padding: 55px 5%;
+    }
+
+    .programs-section .section-header {
+        margin-bottom: 35px;
+    }
+
+    .programs-section .section-header h2 {
+        font-size: 27px;
+    }
+
+    .programs-section .section-intro {
+        font-size: 14px;
+    }
+
+    .programs-section .programs-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .programs-section .program-card {
+        padding: 25px 22px;
+    }
+
+    .programs-section .program-card h3 {
+        font-size: 19px;
+    }
+
+    .programs-section .programs-cta {
+        padding: 38px 20px;
+        margin-top: 40px;
+        border-radius: 12px;
+    }
+
+    .programs-section .programs-cta h3 {
+        font-size: 23px;
+    }
+
+    .programs-section .programs-cta p {
+        font-size: 14px;
+    }
+}
+
+/* ========================================
+   OUR MANDATE & LEADERSHIP
+   ======================================== */
+
+.mandate-leadership-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 65px 20px;
+}
+
+.mandate-leadership-section .section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.mandate-leadership-section .section-intro {
+    max-width: 760px;
+    margin: 12px auto 0;
+    line-height: 1.7;
+}
+
+.mandate-container {
+    background: #f3f7f4;
+    border-left: 5px solid #2f8f6a;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 55px;
+}
+
+.mandate-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.mandate-content h3 {
+    color: #0d3b2c;
+    font-size: 25px;
+    margin: 10px 0 18px;
+}
+
+.mandate-content p {
+    color: #444;
+    line-height: 1.8;
+    margin-bottom: 14px;
+}
+
+.leadership-heading {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 35px;
+}
+
+.leadership-heading h3 {
+    color: #0d3b2c;
+    font-size: 28px;
+    margin: 8px 0 12px;
+}
+
+.leadership-heading p:last-child {
+    color: #555;
+    line-height: 1.7;
+}
+
+.cidh-team {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.cidh-team-card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(13, 59, 44, 0.10);
+    border: 1px solid #e7eee9;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cidh-team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(13, 59, 44, 0.16);
+}
+
+.cidh-team-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    background: #f3f7f4;
+}
+
+.cidh-team-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.cidh-team-info h4 {
+    color: #0d3b2c;
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+
+.cidh-position {
+    color: #c4552a;
+    font-weight: 700;
+    font-size: 14px;
+    margin: 0 0 12px;
+}
+
+.cidh-team-info {
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    overflow: visible;
+}
+
+.cidh-short {
+    color: #444;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 0;
+    height: auto;
+    max-height: none;
+    width: 100%;
+    box-sizing: border-box;
+    white-space: normal;
+    overflow: visible;
+    overflow-wrap: break-word;
+    text-align: center;
+    margin: 10px 0 14px;
+}
+
+.cidh-profile-btn {
+    display: inline-block;
+    background: #0d3b2c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s ease;
+}
+
+.cidh-profile-btn:hover {
+    background: #2f8f6a;
+}
+
+.cidh-hint {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+/* PROFILE POP-UP */
+
+.cidh-profile-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(0, 0, 0, 0.78);
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.cidh-profile-modal.open {
+    display: flex;
+}
+
+.cidh-modal-content {
+    position: relative;
+    background: #fff;
+    width: 100%;
+    max-width: 650px;
+    max-height: 85vh;
+    overflow-y: auto;
+    border-radius: 14px;
+    padding: 35px;
+    text-align: left;
+}
+
+.cidh-modal-content h3 {
+    color: #0d3b2c;
+    font-size: 27px;
+    margin: 10px 0 5px;
+}
+
+.cidh-modal-position {
+    color: #c4552a;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.cidh-modal-content p,
+.cidh-modal-content li {
+    color: #444;
+    line-height: 1.7;
+}
+
+.cidh-modal-content ul {
+    padding-left: 22px;
+}
+
+.cidh-modal-close {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    border: none;
+    background: none;
+    color: #333;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .cidh-team {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .mandate-leadership-section {
+        padding: 45px 15px;
+    }
+
+    .mandate-container {
+        padding: 22px;
+    }
+
+    .cidh-team {
+        grid-template-columns: 1fr;
+    }
+
+    .cidh-team-card img {
+        height: 340px;
+    }
+
+    .cidh-modal-content {
+        padding: 28px 22px;
+    }
+}
