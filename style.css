@@ -1737,6 +1737,11 @@ words moving in background sentence
     }
 }
 
+/*  ====================================
+     Now let's make the hamburger button 
+     look professional and appear 
+     only on phones/tablets.
+     ========================================  */
 
      .menu-toggle {
     display: none;
@@ -1746,7 +1751,6 @@ words moving in background sentence
     font-size: 30px;
     cursor: pointer;
 }
-
 
 /* Mobile Navigation */
 @media (max-width: 900px) {
@@ -1759,7 +1763,10 @@ words moving in background sentence
         display: block;
     }
 
-    .nav-links {
+
+        .nav-links.active {
+    display: flex;
+}
         display: none;
         position: absolute;
         top: 100%;
@@ -1770,10 +1777,9 @@ words moving in background sentence
         gap: 0;
         padding: 10px 0;
     }
-
-    .nav-links.active {
-        display: flex;
-    }
+.nav-links.active {
+    display: flex;
+}
 
     .nav-links li {
         width: 100%;
@@ -1783,6 +1789,14 @@ words moving in background sentence
         display: block;
         padding: 15px 30px;
     }
+
+.verification-result {
+    margin-top: 25px;
+    padding: 18px;
+    border-radius: 6px;
+    display: none;
+    font-size: 14px;
+    line-height: 1.6;
 }
 
 .verification-result.success {
@@ -2723,303 +2737,307 @@ words moving in background sentence
 
 }
 
+/* CIDH-BU TEAM PHOTOGRAPH */
 
-/* ========================================
-   NEWS & ACTIVITIES PAGE
-======================================== */
-
-.page-hero {
-    background-color: #0b5d3b;
-    color: #ffffff;
-    text-align: center;
-    padding: 100px 30px 80px;
-}
-
-.page-hero h1 {
-    font-size: 48px;
-    margin-bottom: 20px;
-}
-
-.page-hero p {
-    max-width: 750px;
-    margin: 0 auto;
-    font-size: 18px;
-    line-height: 1.8;
-}
-
-.news-section,
-.activities-section,
-.recent-news-section {
-    padding: 80px 30px;
-}
-
-.section-heading {
-    text-align: center;
-    margin-bottom: 50px;
-}
-
-.section-heading h2 {
-    font-size: 34px;
-    color: #0b5d3b;
-    margin-bottom: 15px;
-}
-
-.section-heading p {
-    color: #666666;
-    font-size: 16px;
-}
-
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-/* Featured News */
-
-.featured-news-grid {
+.team-photo-container {
     max-width: 900px;
-    margin: 0 auto;
-}
-
-.featured-news-card {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    background: #f5f8f6;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
-}
-
-.news-image-placeholder,
-.recent-news-image {
-    min-height: 280px;
-    background: linear-gradient(
-        rgba(11, 93, 59, 0.75),
-        rgba(11, 93, 59, 0.75)
-    );
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #ffffff;
-    font-size: 18px;
-    font-weight: 600;
+    margin: 40px auto;
     text-align: center;
 }
 
-.news-content,
-.recent-news-content {
-    padding: 35px;
+.team-photo-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
 }
 
-.news-category {
-    display: inline-block;
-    color: #0b5d3b;
+.team-photo-caption {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #666;
+    font-style: italic;
+}
+
+.team-positions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.team-position {
+    padding: 20px;
+    background: #f7f9f6;
+    border-radius: 10px;
+    border-left: 4px solid #278443;
+}
+
+.team-position h4 {
+    margin-bottom: 10px;
+    color: #236b38;
+}
+
+.team-position p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .team-positions {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .team-positions {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   CIDH-BU MANDATE & LEADERSHIP DESIGN
+   ========================================= */
+
+.mandate-leadership-section {
+    padding: 75px 7%;
+    background: #ffffff;
+}
+
+/* Main section heading */
+
+.mandate-leadership-section .section-header {
+    max-width: 850px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.mandate-leadership-section .section-tag {
+    color: #278443;
     font-size: 13px;
     font-weight: 700;
+    letter-spacing: 2px;
     text-transform: uppercase;
-    letter-spacing: 1px;
     margin-bottom: 12px;
 }
 
-.news-content h3,
-.activity-content h3,
-.recent-news-content h3 {
-    color: #222222;
-    font-size: 24px;
-    line-height: 1.4;
-    margin-bottom: 12px;
+.mandate-leadership-section .section-header h2 {
+    color: #174d2b;
+    font-size: 36px;
+    margin-bottom: 18px;
+    line-height: 1.25;
 }
 
-.news-date {
-    color: #777777;
-    font-size: 14px;
-    margin-bottom: 15px;
-}
-
-.news-content p,
-.activity-content p,
-.recent-news-content p {
-    color: #555555;
-    line-height: 1.7;
-}
-
-.news-link {
-    display: inline-block;
-    margin-top: 20px;
-    color: #0b5d3b;
-    font-weight: 700;
-    text-decoration: none;
-}
-
-.news-link:hover {
-    text-decoration: underline;
-}
-
-/* Upcoming Activities */
-
-.activities-section {
-    background-color: #f5f8f6;
-}
-
-.activities-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
-
-.activity-card {
-    background: #ffffff;
-    padding: 30px;
-    border-radius: 10px;
-    display: flex;
-    gap: 20px;
-    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
-}
-
-.activity-date {
-    min-width: 65px;
-    height: 75px;
-    background-color: #0b5d3b;
-    color: #ffffff;
-    text-align: center;
-    border-radius: 6px;
-    padding: 10px 5px;
-}
-
-.activity-month {
-    display: block;
-    font-size: 11px;
-    font-weight: 700;
-}
-
-.activity-day {
-    display: block;
-    font-size: 25px;
-    font-weight: 800;
-    margin-top: 5px;
-}
-
-.activity-content {
-    flex: 1;
-}
-
-.activity-content h3 {
-    font-size: 20px;
-}
-
-/* Recent News */
-
-.recent-news-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-}
-
-.recent-news-card {
-    background: #ffffff;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
-}
-
-.recent-news-image {
-    min-height: 210px;
-}
-
-.recent-news-content h3 {
-    font-size: 21px;
-}
-
-/* Call To Action */
-
-.news-cta {
-    background-color: #0b5d3b;
-    color: #ffffff;
-    text-align: center;
-    padding: 80px 30px;
-}
-
-.news-cta h2 {
-    font-size: 34px;
-    margin-bottom: 20px;
-}
-
-.news-cta p {
-    max-width: 700px;
-    margin: 0 auto 30px;
+.mandate-leadership-section .section-intro {
+    color: #626b65;
+    font-size: 17px;
     line-height: 1.8;
 }
 
-.news-cta .btn-primary {
-    background-color: #ffffff;
-    color: #0b5d3b;
+/* Mandate content */
+
+.mandate-leadership-section .mandate-container {
+    max-width: 1050px;
+    margin: 0 auto 75px;
 }
 
-/* Tablet */
-
-@media (max-width: 900px) {
-
-    .activities-grid,
-    .recent-news-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .featured-news-card {
-        grid-template-columns: 1fr;
-    }
-
+.mandate-leadership-section .mandate-content {
+    background: #f5f9f5;
+    padding: 38px 45px;
+    border-left: 5px solid #278443;
+    border-radius: 8px;
 }
 
-/* Mobile */
+.mandate-leadership-section .mandate-content h3 {
+    color: #174d2b;
+    font-size: 25px;
+    line-height: 1.4;
+    margin-bottom: 22px;
+}
+
+.mandate-leadership-section .mandate-content p:not(.section-tag) {
+    color: #505b53;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+/* Leadership introduction */
+
+.mandate-leadership-section .leadership-heading {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.mandate-leadership-section .leadership-heading h3 {
+    color: #174d2b;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.mandate-leadership-section .leadership-heading p:not(.section-tag) {
+    color: #626b65;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Team photograph */
+
+.mandate-leadership-section .team-photo-container {
+    max-width: 950px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.mandate-leadership-section .team-photo-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.mandate-leadership-section .team-photo-caption {
+    color: #68716a;
+    font-size: 14px;
+    margin-top: 14px;
+    font-style: italic;
+}
+
+/* Team responsibilities */
+
+.mandate-leadership-section .team-positions {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.mandate-leadership-section .team-position {
+    background: #ffffff;
+    padding: 25px;
+    border: 1px solid #e1e9e1;
+    border-radius: 10px;
+    border-top: 4px solid #278443;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mandate-leadership-section .team-position:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09);
+}
+
+.mandate-leadership-section .team-position h4 {
+    color: #174d2b;
+    font-size: 17px;
+    line-height: 1.45;
+    margin-bottom: 12px;
+}
+
+.mandate-leadership-section .team-position p {
+    color: #626b65;
+    font-size: 14px;
+    line-height: 1.75;
+    margin: 0;
+}
+
+/* Responsive layout */
+
+@media (max-width: 850px) {
+    .mandate-leadership-section .team-positions {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
 
 @media (max-width: 600px) {
-
-    .page-hero {
-        padding: 70px 20px 60px;
+    .mandate-leadership-section {
+        padding: 50px 5%;
     }
 
-    .page-hero h1 {
-        font-size: 34px;
-    }
-
-    .news-section,
-    .activities-section,
-    .recent-news-section {
-        padding: 60px 20px;
-    }
-
-    .section-heading h2 {
+    .mandate-leadership-section .section-header h2 {
         font-size: 28px;
     }
 
-    .activities-grid,
-    .recent-news-grid {
+    .mandate-leadership-section .mandate-content {
+        padding: 25px 22px;
+    }
+
+    .mandate-leadership-section .mandate-content h3 {
+        font-size: 21px;
+    }
+
+    .mandate-leadership-section .leadership-heading h3 {
+        font-size: 25px;
+    }
+
+    .mandate-leadership-section .team-positions {
         grid-template-columns: 1fr;
     }
-
-    .activity-card {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .news-content,
-    .activity-content,
-    .recent-news-content {
-        padding: 25px;
-    }
-
-    .news-content h3,
-    .activity-content h3,
-    .recent-news-content h3 {
-        font-size: 20px;
-    }
-
-    .news-cta {
-        padding: 60px 20px;
-    }
-
-    .news-cta h2 {
-        font-size: 28px;
-    }
-
 }
+
+/* =================================
+   CIDH-BU MOBILE RESPONSIVENESS
+   ================================= */
+
+@media screen and (max-width: 600px) {
+
+    .mandate-leadership-section {
+        display: block;
+        width: 100%;
+        padding: 40px 16px;
+        box-sizing: border-box;
+    }
+
+    .mandate-leadership-section .section-header h2 {
+        font-size: 27px;
+    }
+
+    .mandate-leadership-section .section-intro {
+        font-size: 15px;
+    }
+
+    .mandate-leadership-section .mandate-content {
+        padding: 22px 18px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .mandate-leadership-section .mandate-content h3 {
+        font-size: 21px;
+    }
+
+    .mandate-leadership-section .mandate-content p {
+        font-size: 15px;
+    }
+
+    .mandate-leadership-section .leadership-heading h3 {
+        font-size: 25px;
+    }
+
+    .mandate-leadership-section .team-photo-container {
+        width: 100%;
+        margin: 25px auto;
+    }
+
+    .mandate-leadership-section .team-photo-container img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .mandate-leadership-section .team-positions {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .mandate-leadership-section .team-position {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
