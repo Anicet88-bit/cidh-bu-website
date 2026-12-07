@@ -201,3 +201,133 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+
+/* ========================================
+   ANNOUNCEMENT SYSTEM
+   Reads the list in announcements.js and:
+   - shows OPEN announcements (deadline not passed)
+   - moves PAST ones to "Completed Activities"
+   - shows the 📢 button only when something is open
+   ======================================== */
+
+(function () {
+
+    if (typeof ANNOUNCEMENTS === "undefined") return;
+
+    const onNewsPage = !!document.getElementById("current-announcements-list");
+
+    function deadlineEnd(text) {
+        return new Date(text + "T23:59:59");
+    }
+
+    function niceDate(text) {
+        return deadlineEnd(text).toLocaleDateString("en-GB", {
+            day: "numeric", month: "long", year: "numeric"
+        });
+    }
+
+    const now = new Date();
+    const open = ANNOUNCEMENTS.filter(function (a) { return now <= deadlineEnd(a.deadline); });
+    const past = ANNOUNCEMENTS.filter(function (a) { return now > deadlineEnd(a.deadline); });
+
+    function detailsList(a, isOpen) {
+        let html = '<ul class="training-info">';
+        (a.details || []).forEach(function (row) {
+            html += "<li><strong>" + row[0] + ":</strong> " + row[1] + "</li>";
+        });
+        html += '<li class="deadline"><strong>Registration deadline:</strong> ' + niceDate(a.deadline) + "</li>";
+        html += "</ul>";
+        if (!isOpen) {
+            html += '<p class="closed-note">Registration for this activity closed on ' + niceDate(a.deadline) + ".</p>";
+        }
+        return html;
+    }
+
+    function fullAnnouncement(a, isOpen) {
+        return '' +
+            '<article class="announcement-details" id="' + a.id + '">' +
+                '<div class="announcement-image">' +
+                    '<a href="' + a.image + '" target="_blank">' +
+                        '<img src="' + a.image + '" alt="' + a.title + '">' +
+                    '</a>' +
+                    '<p class="poster-hint">Click the poster to view it full size</p>' +
+                '</div>' +
+                '<div class="announcement-text">' +
+                    '<span class="status-badge ' + (isOpen ? 'open' : 'closed') + '">' +
+                        (isOpen ? 'Open – ' + a.category : 'Completed') +
+                    '</span>' +
+                    '<h3>' + a.title + '</h3>' +
+                    (a.paragraphs || []).map(function (p) { return '<p>' + p + '</p>'; }).join('') +
+                    '<h4>' + (isOpen ? 'Training Information' : 'Activity Information') + '</h4>' +
+                    detailsList(a, isOpen) +
+                '</div>' +
+            '</article>';
+    }
+
+    /* ---------- news.html ---------- */
+
+    if (onNewsPage) {
+
+        const currentBox = document.getElementById("current-announcements-list");
+        const pastBox = document.getElementById("past-activities-list");
+
+        currentBox.innerHTML = open.length
+            ? open.map(function (a) { return fullAnnouncement(a, true); }).join("")
+            : '<p class="empty-note">There are no open announcements at the moment. Please check again soon.</p>';
+
+        if (pastBox) {
+            pastBox.innerHTML = past.length
+                ? past.map(function (a) { return fullAnnouncement(a, false); }).join("")
+                : '<p class="empty-note">Completed activities will appear here.</p>';
+        }
+    }
+
+    /* ---------- home page cards ---------- */
+
+    const homeGrid = document.getElementById("home-news-grid");
+
+    if (homeGrid) {
+        open.slice().reverse().forEach(function (a) {
+            const card = document.createElement("article");
+            card.className = "news-card announcement-card";
+            card.innerHTML = '' +
+                '<div class="announcement-thumb"><img src="' + a.image + '" alt="' + a.title + '" loading="lazy"></div>' +
+                '<div class="news-content">' +
+                    '<p class="news-date">' + a.category.toUpperCase() + '</p>' +
+                    '<h3>' + a.title + '</h3>' +
+                    '<p>' + a.summary + '</p>' +
+                    '<p class="deadline-note">Registration deadline: ' + niceDate(a.deadline) + '</p>' +
+                    '<a href="news.html#' + a.id + '" class="news-link">Read Full Announcement →</a>' +
+                '</div>';
+            homeGrid.insertBefore(card, homeGrid.firstChild);
+        });
+    }
+
+    /* ---------- 📢 button ---------- */
+
+    const bell = document.getElementById("announcement-bell");
+
+    if (bell) {
+        if (open.length) {
+            const first = open[0];
+            bell.href = onNewsPage ? "#" + first.id : "#news";
+            bell.querySelector(".announcement-float-text").innerHTML =
+                "<strong>" + (open.length > 1 ? open.length + " new announcements" : "New announcement") + "</strong>" +
+                first.shortTitle;
+            bell.hidden = false;
+        } else {
+            bell.hidden = true;
+        }
+    }
+
+    /* ---------- jump to the right announcement after it is drawn ---------- */
+
+    if (location.hash) {
+        const target = document.getElementById(location.hash.slice(1));
+        if (target) {
+            setTimeout(function () { target.scrollIntoView(); }, 50);
+        }
+    }
+
+})();

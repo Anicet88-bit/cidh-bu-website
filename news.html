@@ -11,7 +11,7 @@
     content="width=device-width, initial-scale=1.0"
 >
 
-<title>News & Activities | CIDH-BU</title>
+<title>News &amp; Events | CIDH-BU</title>
 
 <meta
     name="description"
@@ -75,7 +75,7 @@
         <div class="container">
 
             <h1>
-                News & Activities
+                News &amp; Events
             </h1>
 
             <p>
@@ -89,149 +89,20 @@
 
     
 <!-- ========================================
-     FEATURED NEWS
+     CURRENT ANNOUNCEMENTS
+     Filled automatically from announcements.js
      ======================================== -->
 
-<section class="news-section">
+<section class="mushroom-announcement" id="current-announcements">
 
     <div class="container">
 
         <div class="section-heading">
-
-            <h2>Featured News</h2>
-
-            <p>
-                Important updates and upcoming activities from CIDH-BU.
-            </p>
-
+            <h2>Current Announcements</h2>
+            <p>Open opportunities you can apply for now.</p>
         </div>
 
-        <div class="featured-news-grid">
-
-            <article class="featured-news-card">
-
-                <div class="news-image">
-                    <img
-                        src="images/Coming_activities/CIDH-BU_Mushroom_Coming_Training.jpg"
-                        alt="CIDH-BU Mushroom Farming Training Announcement"
-                    >
-                </div>
-
-                <div class="news-content">
-
-                    <span class="news-category">
-                        Training Announcement
-                    </span>
-
-                    <h3>
-                        Mushroom Farming and Entrepreneurship Training
-                    </h3>
-
-                    <p class="news-date">
-                        Upcoming Activity | Register by 25 March 2027
-                    </p>
-
-                    <p>
-    Community Innovation and Development Hub Burundi (CIDH-BU)
-    is preparing to organise practical training in mushroom
-    production and entrepreneurship. The initiative aims to
-    equip participants with practical production skills and
-    promote sustainable livelihoods and income-generating
-    opportunities.
-</p>
-
-                    <a
-                        href="#mushroom-training"
-                        class="news-link"
-                    >
-                        Read Full Announcement →
-                    </a>
-
-                </div>
-
-            </article>
-
-        </div>
-
-    </div>
-
-</section>
- 
-
-<!-- ========================================
-     FULL MUSHROOM TRAINING ANNOUNCEMENT
-     ======================================== -->
-
-<section class="mushroom-announcement" id="mushroom-training">
-
-    <div class="container">
-
-        <div class="section-heading">
-            <h2>Mushroom Farming Training</h2>
-            <p>
-                Practical skills, entrepreneurship and sustainable livelihoods.
-            </p>
-        </div>
-
-        <div class="announcement-details">
-
-            <div class="announcement-image">
-                <a href="images/Coming_activities/CIDH-BU_Mushroom_Coming_Training.jpg" target="_blank">
-                    <img
-                        src="images/Coming_activities/CIDH-BU_Mushroom_Coming_Training.jpg"
-                        alt="CIDH-BU Mushroom Farming Training"
-                    >
-                </a>
-                <p class="poster-hint">Click the poster to view it full size</p>
-            </div>
-
-            <div class="announcement-text">
-
-                <span class="news-category">
-                    Training Announcement
-                </span>
-
-                <h3>
-                    Mushroom Farming and Entrepreneurship Training
-                </h3>
-
-                <p>
-                    Community Innovation and Development Hub Burundi
-                    (CIDH-BU) is preparing to organise practical training
-                    in mushroom production and entrepreneurship.
-                </p>
-
-                <p>
-                    The training will provide participants with practical
-                    knowledge and skills in mushroom production, business
-                    development and opportunities for sustainable
-                    income generation.
-                </p>
-
-                <h4>Training Information</h4>
-
-                <ul class="training-info">
-                    <li><strong>Organiser:</strong> CIDH-BU</li>
-                    <li><strong>Training:</strong> Mushroom Farming and Entrepreneurship</li>
-                    <li><strong>Training date:</strong> To be announced after registration</li>
-                    <li><strong>Venue:</strong> CIDH-BU office</li>
-                    <li>
-                        <strong>How to register:</strong>
-                        Send your motivation letter (1 page) and CV to
-                        <a href="mailto:anicetbucumi74@gmail.com?subject=Registration%20-%20Mushroom%20Farming%20and%20Entrepreneurship%20Training">anicetbucumi74@gmail.com</a>.
-                        For more details, open the
-                        <a href="images/Coming_activities/CIDH-BU_Mushroom_Coming_Training.jpg" target="_blank">announcement flyer</a>.
-                    </li>
-                    <li class="deadline"><strong>Registration deadline:</strong> 25 March 2027</li>
-                </ul>
-
-                <a href="index.html#contact" class="btn-primary">
-                    Contact CIDH-BU
-                </a>
-
-            </div>
-
-        </div>
+        <div id="current-announcements-list" class="announcement-list"></div>
 
     </div>
 
@@ -379,6 +250,27 @@
                 </article>
 
             </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================================
+         COMPLETED ACTIVITIES
+         Announcements move here by themselves after their deadline
+         ======================================== -->
+
+    <section class="mushroom-announcement past-section" id="completed-activities">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <h2>Completed Activities</h2>
+                <p>Past announcements and activities whose registration has closed.</p>
+            </div>
+
+            <div id="past-activities-list" class="announcement-list"></div>
 
         </div>
 
@@ -647,15 +539,13 @@
 </footer>
 
 
-<!-- CURRENT ANNOUNCEMENT ICON (takes reader to the full announcement) -->
-<a href="#mushroom-training" class="announcement-float" aria-label="New announcement: Mushroom Farming Training">
+<!-- ANNOUNCEMENT BUTTON (📢) - appears by itself while an announcement is open -->
+<a href="#current-announcements" class="announcement-float" id="announcement-bell" hidden>
     <span class="announcement-float-icon">📢</span>
-    <span class="announcement-float-text">
-        <strong>New announcement</strong>
-        Mushroom Farming Training
-    </span>
+    <span class="announcement-float-text"></span>
 </a>
 
+<script src="announcements.js" defer></script>
 <script src="script.js" defer></script>
 </body>
 

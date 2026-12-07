@@ -1436,49 +1436,10 @@
     </div>
 
 
-    <div class="news-grid">
+    <div class="news-grid" id="home-news-grid">
 
 
-        <!-- News 1: MUSHROOM TRAINING ANNOUNCEMENT -->
-
-        <article class="news-card announcement-card">
-
-            <div class="announcement-thumb">
-                <img
-                    src="images/Coming_activities/CIDH-BU_Mushroom_Coming_Training.jpg"
-                    alt="CIDH-BU Mushroom Farming Training Announcement"
-                    loading="lazy"
-                >
-            </div>
-
-            <div class="news-content">
-
-                <p class="news-date">
-                    TRAINING ANNOUNCEMENT | 2026
-                </p>
-
-                <h3>
-                    Mushroom Farming and Entrepreneurship Training
-                </h3>
-
-                <p>
-                    CIDH-BU is preparing practical training in mushroom
-                    production and entrepreneurship at the CIDH-BU office.
-                    Apply with a motivation letter and CV.
-                </p>
-
-                <p class="deadline-note">
-                    Registration deadline: 25 March 2027
-                </p>
-
-                <a href="news.html#mushroom-training" class="news-link">
-                    Read Full Announcement →
-                </a>
-
-            </div>
-
-        </article>
-
+        <!-- Open announcements are added here automatically from announcements.js -->
 
         <!-- News 2 -->
 
@@ -2554,18 +2515,17 @@
 </footer>
 
 <!-- ========================================
-     CURRENT ANNOUNCEMENT ICON
-     (floats at bottom-right; takes reader to News & Events)
+     ANNOUNCEMENT BUTTON (📢)
+     Appears by itself while an announcement is open.
+     Text comes from announcements.js - no need to edit here.
      ======================================== -->
 
-<a href="#news" class="announcement-float" aria-label="New announcement: Mushroom Farming Training. Go to News and Events">
+<a href="#news" class="announcement-float" id="announcement-bell" hidden>
     <span class="announcement-float-icon">📢</span>
-    <span class="announcement-float-text">
-        <strong>New announcement</strong>
-        Mushroom Farming Training
-    </span>
+    <span class="announcement-float-text"></span>
 </a>
 
+<script src="announcements.js" defer></script>
 <script src="script.js" defer></script>
 
 </body>
