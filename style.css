@@ -1764,9 +1764,7 @@ words moving in background sentence
     }
 
 
-        .nav-links.active {
-    display: flex;
-}
+    .nav-links {
         display: none;
         position: absolute;
         top: 100%;
@@ -1789,6 +1787,7 @@ words moving in background sentence
         display: block;
         padding: 15px 30px;
     }
+}
 
 .verification-result {
     margin-top: 25px;
@@ -3801,4 +3800,438 @@ words moving in background sentence
     .cidh-modal-content {
         padding: 28px 22px;
     }
+}
+
+
+/* =========================================
+   MUSHROOM TRAINING ANNOUNCEMENT
+   ========================================= */
+
+.mushroom-announcement {
+    padding: 45px 20px;
+    background-color: #f7f9f5;
+}
+
+.mushroom-announcement .section-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.mushroom-announcement .section-heading h2 {
+    font-size: 26px;
+    color: #244b32;
+    margin-bottom: 10px;
+}
+
+.mushroom-announcement .section-heading p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Main announcement layout */
+.announcement-details {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 30px;
+    align-items: center;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+/* Poster image */
+.announcement-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.announcement-image img {
+    width: 250px;
+    height: 300px;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+/* Announcement text */
+.announcement-text {
+    width: 100%;
+}
+
+.announcement-text .news-category {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #47784f;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+}
+
+.announcement-text h3 {
+    font-size: 21px;
+    color: #244b32;
+    margin: 10px 0 15px;
+    line-height: 1.4;
+}
+
+.announcement-text p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    color: #555555;
+}
+
+.announcement-text h4 {
+    font-size: 16px;
+    margin: 18px 0 10px;
+    color: #244b32;
+}
+
+.announcement-text ul {
+    padding-left: 20px;
+    margin-bottom: 18px;
+}
+
+.announcement-text li {
+    font-size: 14px;
+    margin-bottom: 8px;
+    line-height: 1.5;
+    color: #555555;
+}
+
+.announcement-text .btn-primary {
+    display: inline-block;
+    padding: 10px 18px;
+    margin-top: 5px;
+    background-color: #244b32;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.announcement-text .btn-primary:hover {
+    background-color: #356b43;
+}
+
+/* Tablet screens */
+@media screen and (max-width: 900px) {
+    .announcement-details {
+        grid-template-columns: 250px 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .announcement-image img {
+        width: 220px;
+        height: 270px;
+    }
+
+    .announcement-text h3 {
+        font-size: 19px;
+    }
+}
+
+/* Mobile screens */
+@media screen and (max-width: 600px) {
+    .mushroom-announcement {
+        padding: 30px 12px;
+    }
+
+    .announcement-details {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 15px;
+    }
+
+    .announcement-image img {
+        width: 200px;
+        height: 240px;
+    }
+
+    .announcement-text h3 {
+        font-size: 18px;
+    }
+
+    .announcement-text p,
+    .announcement-text li {
+        font-size: 13px;
+    }
+}
+
+/* ========================================
+   COMPACT NEWS & EVENTS SECTION
+   ======================================== */
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.news-card {
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card .news-content {
+    padding: 18px;
+}
+
+.news-card .news-category {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.news-card h3 {
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 10px 0;
+}
+
+.news-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.news-card .news-link {
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.news-section {
+    padding: 45px 20px;
+}
+
+.news-section .section-heading {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.news-section .section-heading h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.news-section .section-heading p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   FEATURED NEWS CARD (news.html) +
+   ANNOUNCEMENT CARD (index.html)
+   ========================================= */
+
+/* Labels inside the announcement must not float on top of the text */
+.featured-news-card .news-category,
+.announcement-text .news-category {
+    position: static;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.featured-news-grid {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.featured-news-card {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 25px;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    padding: 20px;
+}
+
+.featured-news-card .news-image {
+    height: auto;
+    padding: 0;
+    background: none;
+    display: block;
+}
+
+.featured-news-card .news-image img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    display: block;
+    border-radius: 8px;
+}
+
+.poster-hint {
+    text-align: center;
+    font-size: 12px;
+    color: #777777;
+    margin-top: 8px;
+}
+
+/* Small poster on the home page card */
+.announcement-thumb {
+    width: 100%;
+    height: 220px;
+    background: #f4f4f4;
+    overflow: hidden;
+}
+
+.announcement-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+@media (max-width: 700px) {
+    .featured-news-card {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-news-card .news-image img {
+        max-height: 260px;
+        margin: 0 auto;
+    }
+}
+
+
+/* =========================================
+   LINKS LAND BELOW THE STICKY MENU, NOT UNDER IT
+   ========================================= */
+
+[id] {
+    scroll-margin-top: 100px;
+}
+
+
+/* =========================================
+   CURRENT ANNOUNCEMENT ICON (bottom-right)
+   ========================================= */
+
+.announcement-float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 900;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #d5a33b;
+    color: #173e25;
+    padding: 10px 18px 10px 10px;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.announcement-float:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+.announcement-float-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border-radius: 50%;
+    font-size: 22px;
+    animation: announcementPulse 2s ease-in-out infinite;
+}
+
+.announcement-float-text {
+    font-size: 13px;
+    line-height: 1.3;
+}
+
+.announcement-float-text strong {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+@keyframes announcementPulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.8); }
+    50%      { box-shadow: 0 0 0 8px rgba(255, 255, 255, 0); }
+}
+
+/* On phones: show only the round icon */
+@media (max-width: 600px) {
+    .announcement-float {
+        padding: 6px;
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .announcement-float-text {
+        display: none;
+    }
+}
+
+
+/* Registration deadline highlight */
+.announcement-text li.deadline,
+.deadline-note {
+    color: #a33a3a !important;
+    font-weight: 700;
+}
+
+.deadline-note {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+
+/* Training information list */
+.announcement-text .training-info a {
+    color: #236b3b;
+    font-weight: 700;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+.announcement-text .training-info a:hover {
+    color: #c18b2d;
 }

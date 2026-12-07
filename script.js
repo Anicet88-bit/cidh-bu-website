@@ -1,43 +1,57 @@
+/* ========================================
+   MOBILE MENU (works on index.html and news.html)
+   ======================================== */
+
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
-menuToggle.addEventListener("click", function () {
-    navLinks.classList.toggle("active");
-});
+if (menuToggle && navLinks) {
 
-const navItems = document.querySelectorAll(".nav-links a");
-
-navItems.forEach(function (item) {
-    item.addEventListener("click", function () {
-        navLinks.classList.remove("active");
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
     });
-});
+
+    document.querySelectorAll(".nav-links a").forEach(function (item) {
+        item.addEventListener("click", function () {
+            navLinks.classList.remove("active");
+        });
+    });
+}
 
 
-// Certificate Verification
-
-// Certificate Verification
+/* ========================================
+   CERTIFICATE VERIFICATION
+   (only on index.html; skipped safely on news.html)
+   ======================================== */
 
 const verificationForm = document.querySelector(".verification-form");
 const certificateNumber = document.querySelector("#certificate-number");
 
-verificationForm.addEventListener("submit", function (event) {
+if (verificationForm && certificateNumber) {
 
-    event.preventDefault();
+    verificationForm.addEventListener("submit", function (event) {
 
-    const number = certificateNumber.value.trim().toUpperCase();
+        event.preventDefault();
 
-    if (!number) {
-        return;
-    }
+        const number = certificateNumber.value.trim().toUpperCase();
 
-    const verificationURL =
-        "https://verify.cidh-bu.org?id=" +
-        encodeURIComponent(number);
+        if (!number) {
+            return;
+        }
 
-    window.location.href = verificationURL;
+        const verificationURL =
+            "https://verify.cidh-bu.org?id=" +
+            encodeURIComponent(number);
 
-});
+        window.location.href = verificationURL;
+    });
+}
+
+
+/* ========================================
+   CURRENT YEAR IN FOOTER
+   ======================================== */
+
 const currentYear = document.querySelector("#current-year");
 
 if (currentYear) {
