@@ -4508,3 +4508,50 @@ section.news-cta .btn-primary {
     font-size: 14px;
     line-height: 1.7;
 }
+
+
+/* Contact Information Styling */
+
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-contact p {
+    margin: 8px 0;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.footer-contact a {
+    color: #ffffff;
+    font-size: 15px;
+    text-decoration: none;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.footer-contact a:hover {
+    color: #d4a017;
+    text-decoration: underline;
+}
+
+.footer-phone-title {
+    margin-top: 15px !important;
+}
+
+#contact-emails {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#contact-emails a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#contact-emails a:hover {
+    text-decoration: underline;
+}

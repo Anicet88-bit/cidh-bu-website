@@ -331,3 +331,22 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 })();
+
+
+// CIDH-BU Contact Email Addresses
+
+const contactEmails = [
+    "info@cidh-bu.org",
+    "anicetbucumi74@gmail.com",
+    "director@cidh-bu.org"
+];
+
+const emailContainer = document.getElementById("contact-emails");
+
+if (emailContainer) {
+    emailContainer.innerHTML = contactEmails.map(email => `
+        <a href="mailto:${email}">
+            ${email}
+        </a>
+    `).join("");
+}
