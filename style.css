@@ -4555,3 +4555,128 @@ section.news-cta .btn-primary {
 #contact-emails a:hover {
     text-decoration: underline;
 }
+
+
+/* ========================================
+   CIDH-BU GALLERY PROJECTS
+   ======================================== */
+
+.gallery-project {
+    margin-top: 45px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+}
+
+.gallery-project h3 {
+    color: #245c36;
+    font-size: 23px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.gallery-project p {
+    color: #555555;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    max-width: 850px;
+}
+
+/* Photograph Grid */
+
+.project-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Individual Photograph */
+
+.project-photo-grid figure {
+    margin: 0;
+    overflow: hidden;
+    background: #f8faf7;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-photo-grid figure:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.13);
+}
+
+/* Images */
+
+.project-photo-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.project-photo-grid figure:hover img {
+    transform: scale(1.04);
+}
+
+/* Image Captions */
+
+.project-photo-grid figcaption {
+    padding: 14px;
+    color: #444444;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+   ======================================== */
+
+@media screen and (max-width: 600px) {
+
+    .gallery-section,
+    .gallery-projects,
+    .gallery-project {
+        display: block !important;
+        visibility: visible !important;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .gallery-project {
+        padding: 18px;
+        margin-top: 30px;
+    }
+
+    .gallery-project h3 {
+        font-size: 20px;
+    }
+
+    .gallery-project p {
+        font-size: 14px;
+    }
+
+    .project-photo-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .project-photo-grid figure {
+        display: block;
+        width: 100%;
+    }
+
+    .project-photo-grid img {
+        display: block;
+        width: 100%;
+        height: 240px;
+        object-fit: cover;
+    }
+
+}
